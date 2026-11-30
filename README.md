@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-11-30T16:27:30
+**Sist oppdatert:** 2026-11-30T16:30:06
 
 | Kommet | Ikke kommet |
 |---|---|
-| 21/24 | Porsgrunn.Budbil, Farmandstredet, Stathelle |
+| 22/24 | Farmandstredet, Stathelle |
 
 <!-- TVJSON_END -->
