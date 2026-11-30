@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-11-30T16:02:30
+**Sist oppdatert:** 2026-11-30T16:05:02
 
 | Kommet | Ikke kommet |
 |---|---|
-| 14/24 | Horten 11, Porsgrunn.Budbil, Farmandstredet, Sandefjord 32, Sandefjord.Budbil, Skien Vest 54, Sentrum/Ost 56, Downtown 52, ClausLastebil, Stathelle |
+| 16/24 | Horten 11, Porsgrunn.Budbil, Farmandstredet, Sandefjord 32, Sandefjord.Budbil, Skien Vest 54, ClausLastebil, Stathelle |
 
 <!-- TVJSON_END -->
