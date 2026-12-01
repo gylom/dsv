@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-01T15:55:01
+**Sist oppdatert:** 2026-12-01T15:57:32
 
 | Kommet | Ikke kommet |
 |---|---|
-| 18/25 | Sandefjord 31, Sandefjord 32, Sentrum/Ost 56, BO 61, Downtown 52, ClausLastebil, Stathelle |
+| 19/25 | Sandefjord 31, Sandefjord 32, Sentrum/Ost 56, BO 61, ClausLastebil, Stathelle |
 
 <!-- TVJSON_END -->
