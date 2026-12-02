@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-02T16:40:01
+**Sist oppdatert:** 2026-12-02T16:42:30
 
 | Kommet | Ikke kommet |
 |---|---|
-| 22/24 | Larvik 43, Stathelle |
+| 23/24 | Stathelle |
 
 <!-- TVJSON_END -->
