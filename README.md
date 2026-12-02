@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-02T15:52:31
+**Sist oppdatert:** 2026-12-02T15:55:01
 
 | Kommet | Ikke kommet |
 |---|---|
-| 18/24 | Porsgrunn.Budbil, Stokke, Larvik 43, ClausLastebil, David.Notteroy, Stathelle |
+| 20/24 | Porsgrunn.Budbil, Larvik 43, ClausLastebil, Stathelle |
 
 <!-- TVJSON_END -->
