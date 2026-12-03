@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-03T16:42:30
+**Sist oppdatert:** 2026-12-03T16:45:02
 
 | Kommet | Ikke kommet |
 |---|---|
-| 23/25 | Sandefjord 32, Stathelle |
+| 24/25 | Stathelle |
 
 <!-- TVJSON_END -->
