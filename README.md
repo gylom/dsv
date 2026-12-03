@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-03T15:52:32
+**Sist oppdatert:** 2026-12-03T15:55:00
 
 | Kommet | Ikke kommet |
 |---|---|
-| 19/25 | Porsgrunn.Budbil, Sandefjord 31, Sandefjord 32, ClausLastebil, David.Notteroy, Stathelle |
+| 20/25 | Porsgrunn.Budbil, Sandefjord 31, Sandefjord 32, ClausLastebil, Stathelle |
 
 <!-- TVJSON_END -->
