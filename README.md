@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-04T18:00:00
+**Sist oppdatert:** 2026-12-07T12:45:02
 
 | Kommet | Ikke kommet |
 |---|---|
-| 22/24 | Porsgrunn.Budbil, Stathelle |
+| 1/24 | Horten 11, Horten.Budbil, Porsgrunn.Budbil, Farmandstredet, Slagen 24, Revetal, Stokke, Sandefjord 31, Sandefjord 32, Sandefjord.Budbil, Larvik 41, Larvik 43, Skien Vest 54, Gimsoy 55, Sentrum/Ost 56, BO 61, Downtown 52, Skien.Budbil, Jonas , Gabriel, ClausLastebil, David.Notteroy, Stathelle |
 
 <!-- TVJSON_END -->
