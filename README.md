@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-08T16:17:30
+**Sist oppdatert:** 2026-12-08T16:20:01
 
 | Kommet | Ikke kommet |
 |---|---|
-| 24/25 | Porsgrunn.Budbil |
+| 25/25 | Alle kommet |
 
 <!-- TVJSON_END -->
