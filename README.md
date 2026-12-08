@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-08T16:07:31
+**Sist oppdatert:** 2026-12-08T16:10:02
 
 | Kommet | Ikke kommet |
 |---|---|
-| 22/25 | Porsgrunn.Budbil, ClausLastebil, David.Notteroy |
+| 24/25 | Porsgrunn.Budbil |
 
 <!-- TVJSON_END -->
