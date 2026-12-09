@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-09T15:47:32
+**Sist oppdatert:** 2026-12-09T15:50:00
 
 | Kommet | Ikke kommet |
 |---|---|
-| 19/24 | Porsgrunn.Budbil, Revetal, Larvik 43, ClausLastebil, David.Notteroy |
+| 20/24 | Porsgrunn.Budbil, Larvik 43, ClausLastebil, David.Notteroy |
 
 <!-- TVJSON_END -->
