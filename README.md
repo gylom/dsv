@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-10T16:15:02
+**Sist oppdatert:** 2026-12-10T16:17:31
 
 | Kommet | Ikke kommet |
 |---|---|
-| 24/25 | Farmandstredet |
+| 25/25 | Alle kommet |
 
 <!-- TVJSON_END -->
