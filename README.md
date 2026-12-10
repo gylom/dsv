@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-10T16:05:01
+**Sist oppdatert:** 2026-12-10T16:07:31
 
 | Kommet | Ikke kommet |
 |---|---|
-| 21/25 | Farmandstredet, Sandefjord 32, Downtown 52, ClausLastebil |
+| 24/25 | Farmandstredet |
 
 <!-- TVJSON_END -->
