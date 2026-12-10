@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-10T15:57:30
+**Sist oppdatert:** 2026-12-10T16:00:01
 
 | Kommet | Ikke kommet |
 |---|---|
-| 18/25 | Horten.Budbil, Farmandstredet, Sandefjord 32, Sentrum/Ost 56, Downtown 52, ClausLastebil, David.Notteroy |
+| 19/25 | Horten.Budbil, Farmandstredet, Sandefjord 32, Sentrum/Ost 56, Downtown 52, ClausLastebil |
 
 <!-- TVJSON_END -->
