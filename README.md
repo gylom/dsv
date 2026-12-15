@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-15T16:07:31
+**Sist oppdatert:** 2026-12-15T16:10:00
 
 | Kommet | Ikke kommet |
 |---|---|
-| 22/25 | Porsgrunn.Budbil, Ryddebil 25, Sandefjord 32 |
+| 23/25 | Ryddebil 25, Sandefjord 32 |
 
 <!-- TVJSON_END -->
