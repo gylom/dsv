@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-16T16:52:30
+**Sist oppdatert:** 2026-12-16T16:55:01
 
 | Kommet | Ikke kommet |
 |---|---|
-| 23/24 | Stathelle |
+| 24/24 | Alle kommet |
 
 <!-- TVJSON_END -->
