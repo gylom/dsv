@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-16T16:32:30
+**Sist oppdatert:** 2026-12-16T16:35:01
 
 | Kommet | Ikke kommet |
 |---|---|
-| 22/24 | ClausLastebil, Stathelle |
+| 23/24 | Stathelle |
 
 <!-- TVJSON_END -->
