@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-17T15:32:30
+**Sist oppdatert:** 2026-12-17T15:35:01
 
 | Kommet | Ikke kommet |
 |---|---|
-| 14/25 | Porsgrunn.Budbil, Ryddebil 25, Revetal, Stokke, Larvik 43, Sentrum/Ost 56, VTA3800, Downtown 52, ClausLastebil, David.Notteroy, Stathelle |
+| 17/25 | Porsgrunn.Budbil, Revetal, Stokke, Larvik 43, VTA3800, Downtown 52, ClausLastebil, David.Notteroy |
 
 <!-- TVJSON_END -->
