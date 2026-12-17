@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-17T16:07:31
+**Sist oppdatert:** 2026-12-17T16:10:03
 
 | Kommet | Ikke kommet |
 |---|---|
-| 21/25 | Porsgrunn.Budbil, Revetal, Larvik 43, ClausLastebil |
+| 23/25 | Revetal, ClausLastebil |
 
 <!-- TVJSON_END -->
