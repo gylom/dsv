@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-17T16:20:00
+**Sist oppdatert:** 2026-12-17T16:22:30
 
 | Kommet | Ikke kommet |
 |---|---|
-| 23/25 | Revetal, ClausLastebil |
+| 24/25 | ClausLastebil |
 
 <!-- TVJSON_END -->
