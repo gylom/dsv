@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-18T15:47:31
+**Sist oppdatert:** 2026-12-18T15:50:01
 
 | Kommet | Ikke kommet |
 |---|---|
-| 19/24 | Porsgrunn.Budbil, Revetal, Sandefjord 32, ClausLastebil, Stathelle |
+| 20/24 | Revetal, Sandefjord 32, ClausLastebil, Stathelle |
 
 <!-- TVJSON_END -->
