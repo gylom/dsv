@@ -4,7 +4,7 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-18T15:57:31
+**Sist oppdatert:** 2026-12-18T16:00:00
 
 | Kommet | Ikke kommet |
 |---|---|
