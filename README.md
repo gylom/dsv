@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-21T15:17:30
+**Sist oppdatert:** 2026-12-21T15:20:01
 
 | Kommet | Ikke kommet |
 |---|---|
-| 12/22 | Revetal, Sandefjord 32, Larvik 43, Skien Vest 54, Gimsoy 55, Sentrum/Ost 56, BO 61, Downtown 52, Gabriel, ClausLastebil |
+| 13/22 | Revetal, Larvik 43, Skien Vest 54, Gimsoy 55, Sentrum/Ost 56, BO 61, Downtown 52, Gabriel, ClausLastebil |
 
 <!-- TVJSON_END -->
