@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-22T15:02:31
+**Sist oppdatert:** 2026-12-22T15:05:00
 
 | Kommet | Ikke kommet |
 |---|---|
-| 12/23 | Porsgrunn.Budbil, Slagen 24, Sandefjord 31, Sandefjord 32, Larvik 41, Skien Vest 54, Gimsoy 55, Sentrum/Ost 56, BO 61, Downtown 52, ClausLastebil |
+| 13/23 | Porsgrunn.Budbil, Sandefjord 31, Sandefjord 32, Larvik 41, Skien Vest 54, Gimsoy 55, Sentrum/Ost 56, BO 61, Downtown 52, ClausLastebil |
 
 <!-- TVJSON_END -->
