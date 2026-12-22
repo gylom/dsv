@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-22T15:40:01
+**Sist oppdatert:** 2026-12-22T15:42:30
 
 | Kommet | Ikke kommet |
 |---|---|
-| 19/23 | Sandefjord 31, Sandefjord 32, Larvik 41, ClausLastebil |
+| 20/23 | Sandefjord 31, Larvik 41, ClausLastebil |
 
 <!-- TVJSON_END -->
