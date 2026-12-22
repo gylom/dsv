@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-22T15:50:00
+**Sist oppdatert:** 2026-12-22T15:52:30
 
 | Kommet | Ikke kommet |
 |---|---|
-| 22/23 | Sandefjord 31 |
+| 23/23 | Alle kommet |
 
 <!-- TVJSON_END -->
