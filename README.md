@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-21T18:00:02
+**Sist oppdatert:** 2026-12-22T12:45:02
 
 | Kommet | Ikke kommet |
 |---|---|
-| 22/22 | Alle kommet |
+| 2/23 | Horten 11, Horten.Budbil, Porsgrunn.Budbil, Farmandstredet, Slagen 24, Revetal, Stokke, Sandefjord 31, Sandefjord 32, Sandefjord.Budbil, Larvik 41, Skien Vest 54, Gimsoy 55, Sentrum/Ost 56, BO 61, Downtown 52, Skien.Budbil, Jonas , Gabriel, Andebu/kvelde, ClausLastebil |
 
 <!-- TVJSON_END -->
