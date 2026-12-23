@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-23T14:12:31
+**Sist oppdatert:** 2026-12-23T14:15:01
 
 | Kommet | Ikke kommet |
 |---|---|
-| 18/23 | Gimsoy 55, VTA3800, Downtown 52, Skien.Budbil, ClausLastebil |
+| 20/23 | Gimsoy 55, VTA3800, ClausLastebil |
 
 <!-- TVJSON_END -->
