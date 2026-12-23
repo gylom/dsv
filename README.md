@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-23T15:10:00
+**Sist oppdatert:** 2026-12-23T15:12:31
 
 | Kommet | Ikke kommet |
 |---|---|
-| 22/23 | ClausLastebil |
+| 23/23 | Alle kommet |
 
 <!-- TVJSON_END -->
