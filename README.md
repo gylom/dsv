@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-28T14:02:31
+**Sist oppdatert:** 2026-12-28T14:05:00
 
 | Kommet | Ikke kommet |
 |---|---|
-| 14/22 | Porsgrunn.Budbil, Ryddebil 25, Sandefjord.Budbil, Larvik 41, Gimsoy 55, Sentrum/Ost 56, BO 61, Downtown 52 |
+| 15/22 | Porsgrunn.Budbil, Ryddebil 25, Sandefjord.Budbil, Larvik 41, Gimsoy 55, Sentrum/Ost 56, BO 61 |
 
 <!-- TVJSON_END -->
