@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-28T15:02:31
+**Sist oppdatert:** 2026-12-28T15:05:00
 
 | Kommet | Ikke kommet |
 |---|---|
-| 19/22 | Porsgrunn.Budbil, Larvik 41, Gimsoy 55 |
+| 20/22 | Porsgrunn.Budbil, Larvik 41 |
 
 <!-- TVJSON_END -->
