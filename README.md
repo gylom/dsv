@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-29T14:37:30
+**Sist oppdatert:** 2026-12-29T14:40:01
 
 | Kommet | Ikke kommet |
 |---|---|
-| 22/23 | Ryddebil 25 |
+| 23/23 | Alle kommet |
 
 <!-- TVJSON_END -->
