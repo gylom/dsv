@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-29T14:07:31
+**Sist oppdatert:** 2026-12-29T14:10:01
 
 | Kommet | Ikke kommet |
 |---|---|
-| 17/23 | Ryddebil 25, Revetal, Larvik 41, Sentrum/Ost 56, BO 61, Downtown 52 |
+| 18/23 | Ryddebil 25, Revetal, Larvik 41, Sentrum/Ost 56, BO 61 |
 
 <!-- TVJSON_END -->
