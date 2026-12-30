@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-30T15:02:30
+**Sist oppdatert:** 2026-12-30T15:05:01
 
 | Kommet | Ikke kommet |
 |---|---|
-| 22/23 | Larvik 41 |
+| 23/23 | Alle kommet |
 
 <!-- TVJSON_END -->
