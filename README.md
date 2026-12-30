@@ -4,10 +4,10 @@
 
 ## Xibo status
 
-**Sist oppdatert:** 2026-12-30T13:42:31
+**Sist oppdatert:** 2026-12-30T13:45:00
 
 | Kommet | Ikke kommet |
 |---|---|
-| 16/23 | Ryddebil 25, Revetal, Sandefjord.Budbil, Larvik 41, Gimsoy 55, Sentrum/Ost 56, VTA3800 |
+| 18/23 | Ryddebil 25, Revetal, Sandefjord.Budbil, Larvik 41, VTA3800 |
 
 <!-- TVJSON_END -->
